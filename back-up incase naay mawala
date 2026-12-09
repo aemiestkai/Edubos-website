@@ -395,3 +395,28 @@ footer p {
     .portfolio h2 {
          font-size: 30px;
     }
+
+
+    .navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    max-width: 1150px;
+    margin: 0 auto;
+    padding: 18px 24px;
+    box-sizing: border-box;
+}
+
+.nav-links {
+    display: flex;
+    align-items: center;
+    gap: 20px; /* Keeps all 6 links comfortably inside your screen */
+    list-style: none;
+    margin: 0;
+    padding: 0;
+}
+
+
+ <a href="contact" class="button button-primary">Let's work together!</a>
+
+  <a href="contact" class="button button-primary">Let's work together!</a>

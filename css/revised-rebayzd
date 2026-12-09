@@ -284,3 +284,59 @@ html += """                </div>
 </body>
 </html>
 """
+
+
+
+
+<!----nagkagubot pero bahala na huhu-->
+
+
+.about {
+    display: grid;
+    grid-template-columns: 0.75fr 1.25fr;
+    align-items: center;
+    gap: 85px;
+}
+
+
+
+.about-mark { 
+    width: min(100%, 360px);
+    aspect-ratio: 1;
+    max-width: 760px;
+    display: grid;
+    place-items: center;
+    border-radius: 50%;
+    background: var(--sage);
+    color: var(--charcoal);
+    font-family: var(--serif);
+    font-size: 48px;
+    line-height: 1.05;
+    text-align: center;
+    transform: rotate(-7deg);
+}
+
+
+.about-content {
+    max-width: 650px;
+}
+
+
+
+
+.about h2 {
+    margin-bottom: 22px;
+}
+
+
+
+.about-content > p:not(.eyebrow) {
+    margin-bottom: 15px;
+    color: #59615B;
+    font-size: 15px;
+}
+
+
+.about .button {
+    margin-top: 15px;
+}
