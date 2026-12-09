@@ -1,0 +1,397 @@
+
+
+       <div class="filter-buttons" role="tablist" aria-label="Portfolio Categories"></div>
+            <button type="button" class="filter-btn active" data-filter="all">All</button>
+            <button type="button" class="filter-btn" data-filter="photo-editing">Photo Editing</button>
+            <button type="button" class="filter-btn active" data-filter="canva-designs">Canva Designs</button>
+            <button type="button" class="filter-btn active" data-filter="aesthetic-layouts">Aesthetic Layouts</button>
+       </div>
+       
+       
+       <!---kuan gallery grid----->
+        <!---sa photo editing na part ps. i did copy the first figure which is umber one para dali ra and dili nako mag balik-balik ug type--->
+
+       <div class="gallery-grid">
+         <figure class="gallery-item" data-category="photo-editing">
+            <img src="assets/images/photo-editing/edit/-01.jpg" alt="Photo Editing 1" loading="lazy">
+            <figcaption>Photo Edit 01</figcaption>
+        </figure>
+         <figure class="gallery-item" data-category="photo-editing">
+            <img src="assets/images/photo-editing/edit/-02.jpg" alt="Photo Editing 3" loading="lazy">
+            <figcaption>Photo Edit 02</figcaption>
+        </figure>
+         <figure class="gallery-item" data-category="photo-editing">
+            <img src="assets/images/photo-editing/edit/-03.jpg" alt="Photo Editing 3" loading="lazy">
+            <figcaption>Photo Edit 03</figcaption>
+        </figure>
+         <figure class="gallery-item" data-category="photo-editing">
+            <img src="assets/images/photo-editing/edit/-04.jpg" alt="Photo Editing 4" loading="lazy">
+            <figcaption>Photo Edit 04</figcaption>
+        </figure>
+         <figure class="gallery-item" data-category="photo-editing">
+            <img src="assets/images/photo-editing/edit/-05.jpg" alt="Photo Editing 5" loading="lazy">
+            <figcaption>Photo Edit 05</figcaption>
+        </figure>
+         <figure class="gallery-item" data-category="photo-editing">
+            <img src="assets/images/photo-editing/edit/-06.jpg" alt="Photo Editing 6" loading="lazy">
+            <figcaption>Photo Edit 06</figcaption>
+        </figure>
+         <figure class="gallery-item" data-category="photo-editing">
+            <img src="assets/images/photo-editing/edit/-07.jpg" alt="Photo Editing 7" loading="lazy">
+            <figcaption>Photo Edit 07</figcaption>
+        </figure>
+         <figure class="gallery-item" data-category="photo-editing">
+            <img src="assets/images/photo-editing/edit/-08.jpg" alt="Photo Editing 8" loading="lazy">
+            <figcaption>Photo Edit 08</figcaption>
+        </figure>
+         <figure class="gallery-item" data-category="photo-editing">
+            <img src="assets/images/photo-editing/edit/-09.jpg" alt="Photo Editing 9" loading="lazy">
+            <figcaption>Photo Edit 09</figcaption>
+        </figure>
+         <figure class="gallery-item" data-category="photo-editing">
+            <img src="assets/images/photo-editing/edit/-10.jpg" alt="Photo Editing 10" loading="lazy">
+            <figcaption>Photo Edit 10</figcaption>
+        </figure>
+
+        <!----------------------CANVA DESIGNS------------->
+
+        <figure class="gallery-item" data-category="canva-designs">
+               <img src="assets/images/canva-designs/canva-01.png" alt="Canva Design 1" loading="lazy">
+               <figcaption>Canva Design 01</figcaption>
+            </figure>
+           <figure class="gallery-item" data-category="canva-designs">
+               <img src="assets/images/canva-designs/canva-02.png" alt="Canva Design 2" loading="lazy">
+               <figcaption>Canva Design 02</figcaption>
+           </figure>
+           <figure class="gallery-item" data-category="canva-designs">
+               <img src="assets/images/canva-designs/canva-03.png" alt="Canva Design 3" loading="lazy">
+               <figcaption>Canva Design 03</figcaption>
+            </figure>
+            <figure class="gallery-item" data-category="canva-designs">
+               <img src="assets/images/canva-designs/canva-04.png" alt="Canva Design 4" loading="lazy">
+               <figcaption>Canva Design 04</figcaption>
+            </figure>
+            <figure class="gallery-item" data-category="canva-designs">
+               <img src="assets/images/canva-designs/canva-05.png" alt="Canva Design 5" loading="lazy">
+               <figcaption>Canva Design 05</figcaption>
+            </figure>
+            <figure class="gallery-item" data-category="canva-designs">
+               <img src="assets/images/canva-designs/canva-06.png" alt="Canva Design 6" loading="lazy">
+               <figcaption>Canva Design 06</figcaption>
+            </figure>
+            <figure class="gallery-item" data-category="canva-designs">
+               <img src="assets/images/canva-designs/canva-07.png" alt="Canva Design 7" loading="lazy">
+               <figcaption>Canva Design 07</figcaption>
+            </figure>
+            <figure class="gallery-item" data-category="canva-designs">
+               <img src="assets/images/canva-designs/canva-08.png" alt="Canva Design 8" loading="lazy">
+               <figcaption>Canva Design 08</figcaption>
+               <figure class="gallery-item" data-category="canva-designs">
+               <img src="assets/images/canva-designs/canva-09.png" alt="Canva Design 9" loading="lazy">
+               <figcaption>Canva Design 09</figcaption>
+            </figure>
+            <figure class="gallery-item" data-category="canva-designs">
+               <img src="assets/images/canva-designs/canva-10.png" alt="Canva Design 10" loading="lazy">
+               <figcaption>Canva Design 10</figcaption>
+
+            <!------aesthetic layouts-->
+
+            <figure class="gallery-item" data-category="aesthetic-layouts">
+               <img src="assets/images/aesthetic-layouts/layout-01.png" alt="Aesthetic Layout 1" loading="lazy">
+               <figcaption>Aesthetic Layout 01</figcaption>
+            </figure>
+              <figure class="gallery-item" data-category="aesthetic-layouts">
+               <img src="assets/images/aesthetic-layouts/layout-02.png" alt="Aesthetic Layout 2" loading="lazy">
+               <figcaption>Aesthetic Layout 02</figcaption>
+            </figure>
+              <figure class="gallery-item" data-category="aesthetic-layouts">
+               <img src="assets/images/aesthetic-layouts/layout-03.png" alt="Aesthetic Layout 3" loading="lazy">
+               <figcaption>Aesthetic Layout 03</figcaption>
+            </figure>
+              <figure class="gallery-item" data-category="aesthetic-layouts">
+               <img src="assets/images/aesthetic-layouts/layout-04.png" alt="Aesthetic Layout 4" loading="lazy">
+               <figcaption>Aesthetic Layout 04</figcaption>
+            </figure>
+              <figure class="gallery-item" data-category="aesthetic-layouts">
+               <img src="assets/images/aesthetic-layouts/layout-05.png" alt="Aesthetic Layout 5" loading="lazy">
+               <figcaption>Aesthetic Layout 05</figcaption>
+            </figure>
+              <figure class="gallery-item" data-category="aesthetic-layouts">
+               <img src="assets/images/aesthetic-layouts/layout-06.png" alt="Aesthetic Layout 6" loading="lazy">
+               <figcaption>Aesthetic Layout 06</figcaption>
+            </figure>
+              <figure class="gallery-item" data-category="aesthetic-layouts">
+               <img src="assets/images/aesthetic-layouts/layout-07.png" alt="Aesthetic Layout 7" loading="lazy">
+               <figcaption>Aesthetic Layout 07</figcaption>
+            </figure>
+              <figure class="gallery-item" data-category="aesthetic-layouts">
+               <img src="assets/images/aesthetic-layouts/layout-08.png" alt="Aesthetic Layout 8" loading="lazy">
+               <figcaption>Aesthetic Layout 08</figcaption>
+            </figure>
+              <figure class="gallery-item" data-category="aesthetic-layouts">
+               <img src="assets/images/aesthetic-layouts/layout-09.png" alt="Aesthetic Layout 9" loading="lazy">
+               <figcaption>Aesthetic Layout 09</figcaption>
+            </figure>
+              <figure class="gallery-item" data-category="aesthetic-layouts">
+               <img src="assets/images/aesthetic-layouts/layout-10.png" alt="Aesthetic Layout 10" loading="lazy">
+               <figcaption>Aesthetic Layout 10</figcaption>
+            </figure>
+         </div>
+
+       <img src="images/sample-preview.png" alt="Sample creative design work by C'est la vie">
+
+        <div class="portfolio-container">
+             <div class="portfolio-card">
+                <div class="sample sample-one">01</div>
+                <h3>Canva Designs</h3>
+                <p>Creative graphics and visual content.</p>
+            </div>
+
+
+            <div class="portfolio-card">
+                <div class="sample sample-two">02</div>
+                <h3>Photo Editing</h3>
+             <p>Personalized photo edit and enhancements</p>
+         </div>
+
+         <div class="portfolio-card">
+            <div class="sample sample-three">03</div>
+             <h3>Aesthetic Layouts</h3>
+             <p>Simple and organized visual layouts.</p>
+        </div>
+    </div>
+</section>
+
+
+
+<!---sa csss ni-->
+
+
+
+
+
+
+.eyebrow {
+    color: #6f846c;
+    font-size: 12px;
+    font-weight: 700;
+    text-transform: uppercase;
+    font-weight: bold;
+    letter-spacing: 2px;
+    margin-bottom: 14px;
+}
+
+
+.section .eyebrow,
+.portfolio .eyebrow {
+    text-align: center;
+}
+
+
+
+.button {
+    display: inline-block;
+    padding: 12px 24px;
+    background-color: var(--sage);
+    color: var(--charcoal);
+    text-decoration: none;
+    font-weight: 600;
+    font-size: 14px;
+    border: 1px solid transparent;
+    border-radius: 6px;
+    cursor: pointer;
+    transition: background-color 0.2s ease, transform 0.2s ease;
+}
+
+
+.button:hover 
+button:focus-visible {
+     background-color: var(--blue);
+      transform: translateY(-1px);
+      outline: none;
+}
+
+
+services : 
+
+.services-container {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 20px;
+}
+
+
+.service-card {
+    background-color: var(--surface);
+    border: 1px solid var(--border-soft);
+    border-radius: 10px;
+    padding: 24px;
+    transition: transform 0.2s ease, border-shadow 0.2s ease;
+}
+
+mixed ni sha!
+
+
+
+home {
+        width: 88%;
+        min-height: auto;
+        padding: 65px 0 55px;
+        grid-template-columns: 1fr;
+        gap: 25px;
+    }
+
+
+footer {
+    background-color: var(--charcoal);
+    color: var(--cream);
+    text-align: center;
+    padding: 38px 16px;
+}
+
+
+footer h3 {
+    font-size: 24px;
+    margin-bottom: 8px; 
+}
+
+footer p {
+    font-size: 14px;
+    opacity: 0.85;
+    margin-bottom: 4px;
+}
+
+
+@media (max-width: 960px) {
+    .portfolio-container,
+    .services-container {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+
+@media (max-width: 768px) {
+    .navbar {
+        flex-direction: column;
+        gap: 14px;
+        padding: 18px 6%;
+    }
+
+
+    .nav-links {
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 14px 20px;
+    }
+
+
+    .home {
+        padding: 64px 6%;
+        min-height: auto;
+    }
+
+    .home h1 {
+        font-size: 36px;
+    }
+
+    .portfolio-container,
+    .services-container {
+        grid-template-columns: 1fr;
+    }
+
+
+    .section,
+    .portfolio {
+        padding: 56px 6%;
+    }
+
+    .section h2,
+    .portfolio h2 {
+         font-size: 30px;
+    }
+
+
+    """
+
+(base / "index.html").write_text(html, encoding="utf-8")
+(base / "style.css").write_text(css, encoding="utf-8")
+
+print("Created the revised website files:")
+print(f"HTML: {base / 'index.html'}")
+print(f"CSS:  {base / 'style.css'}")
+print(f"Portfolio images preserved: {html.count('loading=\"lazy\"')} gallery images")       
+
+.home {
+        width: 88%;
+        min-height: auto;
+        padding: 65px 0 55px;
+        grid-template-columns: 1fr;
+        gap: 25px;
+    }
+
+
+footer {
+    background-color: var(--charcoal);
+    color: var(--cream);
+    text-align: center;
+    padding: 38px 16px;
+}
+
+
+footer h3 {
+    font-size: 24px;
+    margin-bottom: 8px; 
+}
+
+footer p {
+    font-size: 14px;
+    opacity: 0.85;
+    margin-bottom: 4px;
+}
+
+
+@media (max-width: 960px) {
+    .portfolio-container,
+    .services-container {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+
+@media (max-width: 768px) {
+    .navbar {
+        flex-direction: column;
+        gap: 14px;
+        padding: 18px 6%;
+    }
+
+
+    .nav-links {
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 14px 20px;
+    }
+
+
+    .home {
+        padding: 64px 6%;
+        min-height: auto;
+    }
+
+    .home h1 {
+        font-size: 36px;
+    }
+
+    .portfolio-container,
+    .services-container {
+        grid-template-columns: 1fr;
+    }
+
+
+    .section,
+    .portfolio {
+        padding: 56px 6%;
+    }
+
+    .section h2,
+    .portfolio h2 {
+         font-size: 30px;
+    }

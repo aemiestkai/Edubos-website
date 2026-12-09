@@ -1,6 +1,7 @@
 <!DOCTYPE html>
-<html lang= "en">
+<html lang="en">
 
+<!-----mag butang kog comments ma'am aron dili ra kaayo ko maglibog in identify which part is which. Thankyou-->
 
 <head>
     <meta charset="UTF-8">
@@ -10,11 +11,12 @@
 </head>
 <body>
 
-    <!---HEADER AND NAVIGATION ----->
+    <!---HEADER AND NAVIGATION part ----->
    
     <header>
-        <nav class="navbar">
-            <a href="#home" class="logo">C'est la vie.</a>
+        <header class="site-header">
+        <nav class="navbar" aria-label="Main Navigation">
+            <a href="#home" class="logo">C'est la vie<span></span></a>
 
             <ul class="nav-links">
                 <li><a href="#home">Home</a></li>
@@ -28,119 +30,289 @@
      </header>
 
      <main>
-        <!-- HERO SECTION -->
+
+    
+        <!-- HERO SECTION part -->
 
      <section id="home" class="home">
         <div class="home-content">
-             <p class="eyebrow">CREATIVE DESIGN SERVICE</p>
-              <h1>Every idea deserves <span>a beautiful design</span></h1>
-              <p>Simple, creative, and personalized designs made to bring your ideas to life.</p>
-            <a href="#portfolio" class="button"> Explore our Work</a>
+             <p class="eyebrow">A LITTLE SPACE FOR IDEAS</p>
+              <h1>Every idea deserves <span>a beautiful design</em></h1>
+              <p class="hero-description">
+                   Simple, creative, and personalized designs made to bring your ideas to life.
+                   From school projects to personal and small-business content, let's make something that feels like you.
+              </p>
+
+
+              <div class="hero-actions">
+                <a href="#portfolio" class="button"> Explore our Work</a>
+                <a href="#services" class="text-link">Discover our services <span aria-hidden="true">↗</span></a>
+        </div>
+
+
+        <div class="hero-note">
+            <span class="note-line"></span>
+            <span>Thoughtful designs, made with a personal touch.</span>
+        </div>
+    </div>
+
+
+    <div class="hero-art" aria-label="Preview of creative designs samples">
+        <div class="art-backdrop"></div>
+        <div class="art-label">THE CREATIVE EDIT</div>
+        <div class="art-card art-card-one">
+            <img src="images/canva-04.png" alt="Canva design sample">
+            <span>01 / Canva design</span>
+            </div>
+            <div class="art-sticker" aria-hidden="true">made<br></div>
         </div>
     </section>
 
+
+            <!--intro---->
+
+        <section class="intro-strip" arial-label="0ur design approach">
+            <p>CREATIVE IDEAS</p>
+            <span aria-hidden="true=">*</span>
+            <p>PERSONAL TOUCH</p>
+            <span aria-hidden="true">*</span>
+            <P>SIMPLE DETAILS</P>
+            <span aria-hidden="true">*</span>
+            <P>MADE WITH CARE</P>
+     </section>    
+
     <!-- PORTFOLIO SECTION -->
 
-    <section id="portfolio" class="portfolio">
-       <p class="eyebrow">OUR CREATIVE WORK</p>
-       <h2>Portfolio</h2>
-       <p>A collection of creative designs and visual ideas.</p>
+     <section id="portfolio" class="section portfolio">
+         <div class="section-heading">
+            <p class="eyebrow">A LOOK AT WHAT WE CREATE</p>
+            <h2>Selected <em>works</em></h2>
+            <p>Browse our collection of creative designs and visual ideas.</p>
+        </div>
       
-    <!--SRC IMAGES PART-->
+        <nav class="filter-buttons" aria-label="Portfolio categories"></nav>
+           <a class="filter-btn active" href="#all-work">All work</a>
+           <a class="filter-btn active" href="#photo-editing">Photo Editing</a>
+           <a class="filter-btn active" href="#canva-designs">Canva Designs</a>
+           <a class="filter-btn active" href="#aesthetic-layouts">Aesthetic Layouts</a>
+        </nav>
 
-       <img src="images/sample-preview.png" alt="Sample creative design work by C'est la vie">
-
-        <div class="portfolio-container">
-             <div class="portfolio-card">
-                <div class="sample sample-one">01</div>
-                <h3>Canva Designs</h3>
-                <p>Creative graphics and visual content.</p>
+        <div id="all work" class="gallery-section">
+            <div class="gallery-heading" id="id-photo-editin" >
+                 <div>
+                     <p class="eyebrow">01 / IMAGE DETAILS</p>
+                     <h3>Photo editing</h3>
+                </div>
+                <p>Small adjustments and creative edits give phtos a fresh look.</p>
             </div>
 
+        
+            <div class="gallery-grid">
 
-            <div class="portfolio-card">
-                <div class="sample sample-two">02</div>
-                <h3>Photo Editing</h3>
-             <p>Personalized photo edit and enhancements</p>
-         </div>
 
-         <div class="portfolio-card">
-            <div class="sample sample-three">03</div>
-             <h3>Aesthetic Layouts</h3>
-             <p>Simple and organized visual layouts.</p>
+                    <figure class="gallery-item">
+                      <img src="assests/images/photo-editing-{i:02d}.jpg" alt="'Photo editing">
+                      <figcaption><span>Photo edit</span>{i:02d}</figcaption>
+                   </figure>
+                  </div>
+                       
+
+
+              <div class="gallery-heading" id="aesthetic-layouts">
+                  </div>
+        
+              <p class="eyebrow">02 / CREATIVE GRAPHICS</p>
+              <h3>Canva designs</h3>
+              </div>
+              <p>Posters, presentations, and digital graphics for everyday ideas.</p>
+            </div>
+            <div class="gallery-grid">
+
+                <figure class="gallery-item">
+                         <img src="assets/images/canva-designs/layout-{i:02d}.png" alt="Aesthetic layout sample {i:02d}" loading="lazy">
+                        <figcaption><span>Canva design</span><span>{i:02d}</span></figcaption>
+                  </figure>
+             </div>
+              
+            <div class="gallery-heading" id="aesthetic-layouts">
+               </div>
+                  <p class="eyebrow">03 / VISUAL ARRANGEMENT</p>
+                        <h3>Aesthetic layouts</h3>
+            </div>
+            <p>Neat and balanced layouts for content that deserves room to breathe.</p>
         </div>
-    </div>
-</section>
+        <div class="gallery-grid">
+
+
+            <figure class="gallery-item"></figure>
+                        <img src="assets/images/canva-designs/layout-{i:02d}.png" alt="Aesthetic layout sample {i:02d}" loading="lazy">
+                        <figcaption><span>Canva design</span><span>{i:02d}</span></figcaption>
+                  </figure>
+              </div>
+            </div>
+        </section>  
 
 <!-- SERVICES SECTION -->
 
-<section id="services" class="section services">
-    <p class="eyebrow">WHAT WE OFFER</p>
-    <h2>Our Services</h2>
-    <p>Creative solutions for personal, academic, and business needs.</p>
-     
+         <section id="services" class="section services">
+             <div class=" section-heading">
+                <p class="eyebrow">HOW CAN WE HELP?</p>
+                <h2>Made for your<em>ideas</em></h2>
+                <p>Creative solutions for personal, academic, and business needs.</p>
+             </div>
+ 
 
-    <div class="services-container">
-        <div class="service-card">
-            <h3>01. Canva Designs</h3>
-            <p>Posters, presentations, social media graphics, and customized digital designs</p>
-
-        </div>
-
-        <div class="service-card">
-            <h3>02. Photo Editing</h3>
-            <p>Creative photo edits and enhancements based on your preferences.</p>
-        </div>
-
-
-        <div class="service-card">
-            <h3>03. Aesthetic Layouts</h3>
-            <p>Clean and organized layput for different purposes.</p>
-        </div>
-    </div>
-</section>
+ <!----at this point----i just copied the first 9 lines from the first <article class="service-card"> so that i wont be repeat typing the same thing.--->
+ 
+            <div class="services-container">
+                 <article class="service-card">
+                    <span class="service-number"></span>
+                    <div class="service-card">01</div></span>
+                    <div class="service-icon" aria-hidden=*true>✳</div>
+                    <h3>Canva Designs</h3>
+                    <p>Posters, presentations, social media graphics, and customized digital designs</p>
+                    <a href="#contact" class="card-link">Ask about this service ↗</a>
+                 </article>
+                 
+                 
+                 <article class="service-card featured-service">
+                    <span class="service-number">02</span>
+                    <div class="service-icon" aria-hidden="true">✧</div>
+                    <h3>Photo editing</h3>
+                    <p>Creative photo edits and enhancements shaped around your preferred look and instructions.</p>
+                    <a href="#contact" class="card-link">Ask about this service ↗</a>
+                </article>
+                
+                
+                <article class="service-card">
+                    <span class="service-number">03</span>
+                    <div class="service-icon" aria-hidden="true">⌘</div>
+                    <h3>Aesthetic layouts</h3>
+                    <p>Clean, organized visual layouts for personal content, school needs, and promotional materials.</p>
+                    <a href="#contact" class="card-link">Ask about this service ↗</a>
+                </article>
+            </div>
+        </section>
 
 <!-- ABOUT SECTION -->
 
-<section id="about" class="section about">
-    <p class="eyebrow">GET TO KNOW US</p>
-    <h2>A Little About C'est la vie</h2>
-    <p> C'est la vie is a creative design service that offers Canva Designs, photo editing, and aesthetic layouts.</p>
-    <p>We aim to help students, individuals, and small business create attractive visual content for
-    school projects, personal use,and online promotion.</p>
+        <section id="about" class="section about">
+            <div class="about-mark" aria-hidden="true">c'est<br>la vie.</div>
+            <div class="about-mark" aria-hidden=""true>c'est la vie.</div>
+            <p class="eyebrow">A LITTLE ABOUT US</p>
+            <h2>Design should feel <em>personal.</em></h2>
+        </p>
+             C'est la vie is a creative design service that offers Canva Designs,
+             photo editing, and aesthetic layouts.
+    
+        </p>
+        <p>
+            We aim to help students, individuals, and small business create attractive visual content for
+            school projects, personal use, and online promotion.
+        </p>
+         <p>
+            Every idea is different. That's why we value your preferences, clear communication, 
+             and thoughtful revisions to help create a design that matches what you have in mind.
+        </p>
+        <a href="contact" class="button button-primary">Let's work together!</a>
+ </div>
 </section>
 
 <!-- PRICE GUIDE SECTION -->
 
 <section id="prices" class="section">
-    <p class="eyebrow">SIMPLE AND AFFORDABLE</p>
-    <h2>Price Guide</h2>
+    <p class="eyebrow">CLEAR AND FLEXIBLE</p>
+    <h2>A guide tp</em>pricing</h2></em></h2>
     <p>Every project is customized according to the needs and preferences.</p>
-    <a href="#contact" class="button">Ask for a Quote</a>
-</section>
+</div>
+
+<!----same with the services section, i just also copied the same first <article class="price-card"> 
+    which is on the bottom) up to last then just change the variables.to give the specific detail,here: <article class="price-card">
+                    <p class="eyebrow">01 / GRAPHICS</p>
+                    <h3>Canva designs</h3>
+                    <p class="price-label">Custom quote</p>
+                    <p>For posters, presentations, announcements, and social media graphics.</p>
+                </article> --->
+
+
+ <div class="price-grid">
+                <article class="price-card">
+                    <p class="eyebrow">01 / GRAPHICS</p>
+                    <h3>Canva designs</h3>
+                    <p class="price-label">Custom quote</p>
+                    <p>For posters, presentations, announcements, and social media graphics.</p>
+                </article>
+                 <article class="price-card">
+                    <p class="eyebrow">02 / PHOTO WORK</p>
+                    <h3>Photo editing</h3>
+                    <p class="price-label">Custom quote</p>
+                    <p>Based on the number of photos and the type of edits requested.</p>
+                </article>
+                  <article class="price-card">
+                    <p class="eyebrow">03 / LAYOUTS</p>
+                    <h3>Aesthetic layouts</h3>
+                    <p class="price-label">Custom quote</p>
+                    <p>Based on the layout size, content, and level of detail.</p>
+                </article>
+            </div>
+            <p class="price-note">To receive an estimate, send your project details through the inquiry section.</p>
+            <a href="#contact" class="button button-dark">Request a quote</a>
+        </section>
+
+            
 
 <!-- CONTACT SECTION -->
 
 <section id="contact" class="section contact">
-    <p class="eyebrow">LET'S CONNECT</p>
-    <h2>Have a project in mind?</h2>
+    <div class="contact-copy">
+    <h2>HAVE A PROJECT IN MIND?</h2>
+    <h2>Let's make your idea <em>happen.</em></h2>
     <p>Tell us about your ideas. Let's create something meaningful together.</p>
+    <div class="contact-detail">
+        <span class="detail-mark" aria-hidden="true">✉</span>
+        <span>Use the inquiry form to share your project details.</span>
+    </div>
+    </div>
 
-    <form>
-        <input type="text" placeholder="Your Name" required>
-        <input type="email" placeholder="Your Email" required>
-        <textarea placeholder="Tell us about your project..." rows="5" required></textarea> 
-        <button type="submit" class="button">Send Inquiry</button>
+    </div>
+       <form class="contact-form" action="#" method="get">
+                <label for="name">Your name</label>
+                <input type="text" id="name" name="name" placeholder="e.g. Kai Vernamiest" required>    
+    
+        <label for="email">Email address</label>
+         <input type="email" id="email" name="email" placeholder="you@example.com" required>
+
+
+
+        <label for="service">What service are you interested in?</label>
+         <select id="service" name="service" required>
+            <option value="" disabled selected>Select a service</option>
+            <option value="Canva designs">Canva designs</option>
+            <option value="Photo editing">Photo editing</option>
+            <option value="Aesthetic layouts">Aesthetic layouts</option>
+            <option value="Other">Other / Not sure yet</option>
+        </select>
+        
+        <label for="message">Tell us about your project</label>
+        <textarea id="message" name="message" rows="5" placeholder="Describe your idea, preferred style, and what you need..." required></textarea>
+        
+      
+        <button type="submit" class="button">Send Inquiry <span aria-hidden="true">↗</span></button>
+        <p class="form-note">Website demo: connect this form to an email or form service to receive real inquiries.</p>
     </form>
 </section>
 </main>
 
 <!-- FOOTER -->
+ <footer class="footer">
 
-<footer>
-    <h3>C'est la vie.</h3>
-    <p>Creative designs made with a personal touch.</p>
-    <p>Developer: Juliet Cassandra A. Edubos</p>
+    <div class="footer-top">
+    <a href="#home" class="footer-logo">C'est la vie<span>.</span></a>
+    <p>Creative designs made with a personal touch,hihi.</p>
+    <a href="#home" class="back-top">↑</a>
+    </div>
+    <div class="footer-bottom">
+    <p>Developed by Juliet Cassandra A. Edubos</p>
     <p>© 2026 C'est la vie. All rights reserved.</p>
 </footer>
 </body>
